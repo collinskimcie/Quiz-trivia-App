@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="Quiz App.css">
+</head>
+<body>
+    <div class="quiz-header-title">🎯 Quiz Master</div>
+    <div class="quiz-container">
+        <!-- Header: timer and streak -->
+        <div class="header">
+            <div class="timer">Time: <span id="time">60</span></div>
+            <div class="streak">🔥Streak: <span id="streak">0</span></div>
+        </div>
+    <!-- Progress Indicator -->
+    <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <!-- Question Display -->
+    <div class="question-number" id="question-number"></div>
+    <div class="question" id="question-text">question will appear here</div>
+    <!-- Answer Options -->
+    <div class="options"></div>
+    <!-- Navigation Buttons -->
+    <div class="navigation-buttons">
+        <button id="prev-btn" class="nav-btn prev-btn" disabled>← Previous</button>
+        <button id="next-btn" class="nav-btn next-btn">Next →</button>
+    </div>
+    <!-- Feedback and Explanation -->
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <div class="explanation" id="explanation"></div>
+    <!-- Results Section -->
+     <div class="Results">
+        <div class="score-title">Results</div>
+     <div class="score-grid" aria-live="polite">
+        <div class="score-card">
+            <div class="score-label">Correct</div>
+            <div class="score-value" id="correct-answers">0</div>
+            <span><span class="score-unit"> / </span><span id="total">0</span></span>
+        </div>
+        <div class="score-card">
+            <div class="score-label">Percentage</div>
+            <div class="score-value" id="percentage">0%</div>
+            <span><span class="score-unit">%</span></span>
+        </div>
+        <span><span class="score-unit"> . </span></span>
+     </div>
+     </div>
+        <div class="score-summary" id="summary"></div>
+        <div class="review" id="review"></div>
+    </div>
+    <button id="restart-btn" class="restart-btn">Restart Quiz</button>
+    </div>
+    <script src="Quiz App.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
